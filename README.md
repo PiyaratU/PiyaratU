@@ -10,26 +10,26 @@
 - 💼 Developer at Digix Technology
 - 🎨 Started from UI/UX — design in Figma / Adobe XD, then build it
 - 📫 How to reach me: **piyarat4543@gmail.com**
-- 🌐 Portfolio: https://portfolio-theta-nine-25.vercel.app
+- 🌐 Portfolio: https://portfolio-piyarat-u.vercel.app
 
 ## 🛠️ Languages and Tools
 
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap,vite" alt="Frontend" />
 </p>
 
 **Backend & Data**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,postgres,mysql,mongodb,firebase" alt="Backend and data" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,py,prisma,postgres,mysql,mongodb,firebase" alt="Backend and data" />
 </p>
 
 **Design & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=figma,xd,git,github,docker,postman,jest,vitest,vscode" alt="Design and tools" />
+  <img src="https://skillicons.dev/icons?i=figma,xd,git,github,docker,azure,postman,jest,vitest,vscode" alt="Design and tools" />
 </p>
 
 ## 📌 Projects
